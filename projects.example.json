@@ -1,0 +1,17 @@
+{
+  "projects": [
+    {
+      "board": "my-project",
+      "directory": "~/code/my-project",
+      "limit": 60
+    },
+    {
+      "board": "side-project",
+      "limit": 80
+    },
+    {
+      "board": "docs-site",
+      "directory": "../docs-site"
+    }
+  ]
+}

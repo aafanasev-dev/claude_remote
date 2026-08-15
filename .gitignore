@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# Test / tool caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local configuration - holds the Notion secret
+.env
+
+# Per-board runtime state written next to the working directory
+.claude_notion/
